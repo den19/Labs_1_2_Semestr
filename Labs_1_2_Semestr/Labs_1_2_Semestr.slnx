@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Semestr_1/">
+    <Project Path="Lab_1_semestr/Task_15.csproj" />
+    <Project Path="Task_23/Task_23.csproj" />
+  </Folder>
+  <Folder Name="/Semestr_2/">
+    <Project Path="Task_16/Task_16.csproj" />
+  </Folder>
+</Solution>
